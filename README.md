@@ -22,6 +22,7 @@ My purple Fedora KDE Plasma desktop.
 | Icons | AstroMix: [Papirus](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) with violet folders and a few custom icons |
 | Font | Adwaita Sans, and JetBrainsMono Nerd Font in Konsole |
 | Window effects | Desktop Cube, Wobbly Windows, Magic Lamp |
+| Browser | LibreWolf |
 | Terminal | Konsole with the Neon Purple colors, a two-line prompt and fastfetch |
 
 ## Install
@@ -45,11 +46,12 @@ Made for Fedora KDE with Plasma 6. The script saves your old settings to
    cd Fedora-Customization
    ./install.sh              # everything except the top bar
    ./install.sh --top-panel  # also adds the top bar as a new panel
+   ./install.sh --librewolf  # also makes LibreWolf the default browser
    ```
 
 4. Log out and back in.
 
-`--top-panel` doesn't remove your old panels. Right-click them to remove the ones you don't want.
+You can use both options together. `--top-panel` doesn't remove your old panels. Right-click them to remove the ones you don't want.
 The dock has my pinned apps, so apps you don't have installed won't work until you change them.
 
 ## Shortcuts

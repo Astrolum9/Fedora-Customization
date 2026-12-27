@@ -53,7 +53,18 @@ echo "== Dock"
 cp "$HERE/krema/kremarc" "$CONF/kremarc"
 command -v krema >/dev/null || echo "Krema is not installed yet, see the README."
 
-if [ "${1:-}" = "--top-panel" ] && [ -n "$QDBUS" ]; then
+if [[ " $* " == *" --librewolf "* ]]; then
+  if [ -f /usr/share/applications/librewolf.desktop ]; then
+    echo "== LibreWolf as default browser"
+    [ -e "$CONF/mimeapps.list" ] && cp -a "$CONF/mimeapps.list" "$B/"
+    xdg-settings set default-web-browser librewolf.desktop
+    kwriteconfig6 --file kdeglobals --group General --key BrowserApplication librewolf.desktop
+  else
+    echo "LibreWolf is not installed, skipping it."
+  fi
+fi
+
+if [[ " $* " == *" --top-panel "* ]] && [ -n "$QDBUS" ]; then
   echo "== Top bar"
   "$QDBUS" org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell.evaluateScript "$(cat "$HERE/plasma/top-panel.js")"
 fi
