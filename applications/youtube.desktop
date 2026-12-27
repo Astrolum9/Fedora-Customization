@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=YouTube
+Comment=Open YouTube in LibreWolf
+Exec=/usr/share/librewolf/librewolf https://www.youtube.com/
+Icon=youtube
+Terminal=false
+Categories=Network;AudioVideo;
+StartupNotify=true

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": { "source": "fedora_small", "color": { "1": "magenta", "2": "white" }, "padding": { "top": 1, "left": 2, "right": 3 } },
+  "display": { "separator": "  ", "color": { "keys": "magenta", "title": "blue" } },
+  "modules": [
+    "title",
+    { "type": "os", "key": "OS    " },
+    { "type": "kernel", "key": "Kernel" },
+    { "type": "de", "key": "KDE   " },
+    { "type": "cpu", "key": "CPU   " },
+    { "type": "memory", "key": "RAM   " },
+    { "type": "disk", "key": "Disk  ", "folders": "/" },
+    { "type": "uptime", "key": "Uptime" },
+    "colors"
+  ]
+}

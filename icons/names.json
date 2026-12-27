@@ -1,0 +1,61 @@
+{
+  "settings": [
+    "computersettings",
+    "gnome-control-center",
+    "gnome-settings",
+    "kcontrol",
+    "org.kde.systemsettings",
+    "org.xfce.settings.manager",
+    "package_settings",
+    "preferences-system",
+    "systemsettings",
+    "utilities-tweak-tool",
+    "xfce-system-settings",
+    "xfce4-mcs-manager",
+    "yast-powertweak"
+  ],
+  "calendar": [
+    "agenda",
+    "calligraplan",
+    "calligraplanner",
+    "calligraplanwork",
+    "com.github.georgekap1an.chores",
+    "evolution-tasks",
+    "gnome-planner",
+    "korganizer",
+    "org.kde.korganizer",
+    "plan",
+    "planner",
+    "planwork"
+  ],
+  "monitor": [
+    "deepin-system-monitor",
+    "gkrellm",
+    "gnethogs",
+    "gnome-monitor",
+    "gnome-system-monitor",
+    "ksysguard",
+    "nwg-processes",
+    "org.gnome.SystemMonitor",
+    "org.kde.plasma-systemmonitor",
+    "org.kde.plasma.awesomewidget",
+    "org.kde.plasma.systemloadviewer",
+    "org.kde.resourcesMonitor",
+    "org.xfce.taskmanager",
+    "package_utilities",
+    "qps",
+    "utilities-system-monitor"
+  ],
+  "spectacle": [
+    "applets-screenshooter",
+    "org.kde.spectacle",
+    "spectacle"
+  ],
+  "dolphin": [
+    "org.kde.dolphin",
+    "system-file-manager"
+  ],
+  "chatgpt": [
+    "chatgpt"
+  ]
+}
